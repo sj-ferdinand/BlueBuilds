@@ -2,6 +2,10 @@
 # yaml-language-server: $schema=https://schema.blue-build.org/module-stage-list-v1.json
 
 modules:
+  - type: script
+    scripts:
+      - laptops-install-codium-repo.sh
+
   - type: dnf
     #repos:
       #copr:
@@ -22,6 +26,8 @@ modules:
         - winetricks
 
         - steam # the flatpak struggles with some stuff like big picture
+
+        - codium
 
   - type: default-flatpaks
     configurations:
@@ -67,7 +73,7 @@ modules:
           - org.kde.skanpage
 
         # code
-          - com.vscodium.codium
+        #  - com.vscodium.codium
 
         # office
           - org.mozilla.thunderbird
