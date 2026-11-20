@@ -36,7 +36,6 @@ modules:
         install: 
 
         # games
-          - io.itch.itch
           - org.libretro.RetroArch
 
           - org.kde.kmahjongg
@@ -46,6 +45,9 @@ modules:
           - org.kde.kbounce
           - org.kde.kpat
           - org.kde.kjumpingcube
+
+          - org.prismlauncher.PrismLauncher
+          - com.modrinth.ModrinthApp
 
         # security
           - io.ente.auth
@@ -66,14 +68,11 @@ modules:
           - org.kde.krdc
           - org.kde.okteta
           - org.kde.kompare
-          - org.kde.koko
+          # - org.kde.koko
 
         # printing
           - net.epson.epsonscan2
           - org.kde.skanpage
-
-        # code
-        #  - com.vscodium.codium
 
         # office
           - org.mozilla.thunderbird
