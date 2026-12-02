@@ -5,7 +5,7 @@ modules:
   - type: os-release
     properties:
       PRETTY_NAME: Fedora Kinoite (BlueBuild)
-      BUILD_ID: "13i"
+      BUILD_ID: "13j"
 
   - type: files
     files:
@@ -34,7 +34,7 @@ modules:
         - git
         - monitor-edid
         - setroubleshoot
-        - yt-dlp
+        #- yt-dlp
         #- PackageKit-bootc # requires terra
         - qt6-qtwebsockets-devel
 
