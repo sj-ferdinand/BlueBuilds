@@ -164,8 +164,8 @@ modules:
           - md.obsidian.Obsidian
           - org.kde.okular
 
-        remove:
-          - org.mozilla.firefox
+        #remove:
+        #  - org.mozilla.firefox
 
       # - notify: false
       #   scope: user
