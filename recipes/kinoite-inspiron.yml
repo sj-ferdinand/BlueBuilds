@@ -28,8 +28,6 @@ modules:
         - virt-manager
         - libvirt
 
-        - libfuse
-        
   - type: default-flatpaks
     configurations:
       - notify: true
