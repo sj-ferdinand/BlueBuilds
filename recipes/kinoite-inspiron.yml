@@ -27,6 +27,8 @@ modules:
         - rEFInd-tools
         - virt-manager
         - libvirt
+
+        - libfuse
         
   - type: default-flatpaks
     configurations:
