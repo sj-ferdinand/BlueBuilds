@@ -1,0 +1,1 @@
+ACTION=="add", SUBSYSTEM=="usb", ATTRS{idVendor}=="2dc8", ATTR{power/wakeup}="enabled", ATTR{power/control}="on"

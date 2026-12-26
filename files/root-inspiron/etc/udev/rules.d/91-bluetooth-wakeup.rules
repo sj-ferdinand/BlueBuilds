@@ -1,0 +1,1 @@
+ACTION=="add", SUBSYSTEM=="usb", KERNEL=="3-3", ATTR{power/wakeup}="enabled", ATTR{power/control}="on"
