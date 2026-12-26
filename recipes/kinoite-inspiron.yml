@@ -37,6 +37,11 @@ modules:
         install:
           - io.github.pwr_solaar.solaar
 
+  - type: files
+    files:
+      - source: root-inspiron
+        destination: /
+
   - type: script
     scripts:
       - add-bluetooth-conf-extras.sh
