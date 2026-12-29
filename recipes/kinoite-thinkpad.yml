@@ -20,10 +20,10 @@ modules:
     properties:
       DEFAULT_HOSTNAME: x1carbon
 
-  - type: dnf
-    install:
-      packages:
-        - pipewire-config-raop
+  #- type: dnf
+  #  install:
+  #    packages:
+  #      - pipewire-config-raop
 
   # python-validity and its copr have gone unmaintained and rely on an old python abi that's no longer supported by f45
   # it will stay here for now in case it gets picked up and fixed again but disabled so it doesn't mess up the builds
