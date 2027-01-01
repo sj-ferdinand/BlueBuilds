@@ -1,0 +1,6 @@
+[Unit]
+Description=Periodically prune docker images to save storage space
+
+[Service]
+Type=oneshot
+ExecStart=docker image prune -fa

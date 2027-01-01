@@ -1,0 +1,9 @@
+[Unit]
+Description=Periodically prune docker images to save storage space
+
+[Timer]
+OnCalendar=13:30
+AccuracySec=1h
+
+[Install]
+WantedBy=timers.target
